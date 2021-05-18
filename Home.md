@@ -4,4 +4,4 @@ List of licenses:
 *  Poppychips 3D Models license.
 *  Propietary Max License.
 ### I'll be adding more. Stay tuned!
-### _Unles otherwised, the content of this wiki is under Propietary Max License_
+### _Unles otherwised, the content of this wiki is under Propietary Max License._
