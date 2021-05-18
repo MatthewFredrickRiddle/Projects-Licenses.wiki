@@ -5,3 +5,5 @@ This license allow you to use a work for your personal use, and, attributing the
 * 3D Models.
 # You can:
 ![](https://raw.githubusercontent.com/MatthewFredrickRiddle/Proyects-Licenses/bb011e8a21b591ce54f756390d683235d6c16cdd/Logos/Poppychips%203D%20Models%20LCNS.svg)
+# Under these terms:
+![](https://github.com/MatthewFredrickRiddle/Proyects-Licenses/blob/main/Logos/Poppychips%203D%20Models%20LCNS%202.svg)
